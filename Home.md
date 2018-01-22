@@ -8,9 +8,9 @@
 
 [第1～2周：基础练习-命令行与记事本](https://github.com/davideuler/road-to-soft-design/wiki/%E7%AC%AC1~2%E5%91%A8-%E5%9F%BA%E7%A1%80%E7%BB%83%E4%B9%A0-%E5%91%BD%E4%BB%A4%E8%A1%8C%E4%B8%8E%E8%AE%B0%E4%BA%8B%E6%9C%AC)
 
-第3-4周：开源项目学习与使用 - 基础架构问题的解决之道
+[第3-4周：开源项目学习与使用 - 基础架构问题的解决之道](%E7%AC%AC3~4%E5%91%A8%EF%BC%9A%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE%E5%AD%A6%E4%B9%A0%E4%B8%8E%E4%BD%BF%E7%94%A8---%E5%9F%BA%E7%A1%80%E6%9E%B6%E6%9E%84%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E5%86%B3%E4%B9%8B%E9%81%93)
 
-第5-6周：快速白板设计
+[第5-6周：快速白板设计](rapid-onboard-design)
 
 第7-8周：综合系统设计实战
 
