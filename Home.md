@@ -6,7 +6,7 @@
 
 这一系列的实践题目，在逐渐的完善之中。 如果您有好的参考题目，可以发我Pull Request。
 
-第1-2周：基础练习-命令行与记事本
+[第1～2周：基础练习-命令行与记事本](https://github.com/davideuler/road-to-soft-design/wiki/%E7%AC%AC1~2%E5%91%A8-%E5%9F%BA%E7%A1%80%E7%BB%83%E4%B9%A0-%E5%91%BD%E4%BB%A4%E8%A1%8C%E4%B8%8E%E8%AE%B0%E4%BA%8B%E6%9C%AC)
 
 第3-4周：开源项目学习与使用 - 基础架构问题的解决之道
 
